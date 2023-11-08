@@ -1,5 +1,3 @@
-Princípios de Projeto - editmode: org-mode
-
 ** Princípio de Responsabilidade Única
  As classes =Ship=, =Enemy= e =Bullet= utilizam o conceito de responsabilidade única ao possuírem métodos que executam funções específicas e que fazem sentido com o propósito da classe, facilitando na manutenção e na compreensão do código. 
 #+BEGIN_EXAMPLE 
