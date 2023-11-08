@@ -1,9 +1,9 @@
 #+BEGIN_QUOTE
-Tiago Magela Borges
+[[https://github.com/TiagoMagBorges][Tiago Magela Borges]]
 
-Herbert Maia Tolentino
+[[https://github.com/herbertmaiamtt][Herbert Maia Tolentino]]
 
-Renata Virna Balbino
+[[https://github.com/dwarcy][Renata Virna Balbino]]
 
 /11.2023/
 #+END_QUOTE
